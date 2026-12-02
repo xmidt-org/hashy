@@ -1,7 +1,10 @@
 # hashy
 
-[![Build Status](https://github.com/xmidt-org/hashy/workflows/CI/badge.svg)](https://github.com/xmidt-org/hashy/actions)
-[![codecov.io](https://codecov.io/github/xmidt-org/hashy/coverage.svg?branch=main)](https://codecov.io/github/xmidt-org/hashy?branch=main)
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/hashy](https://github.com/rdkcentral/hashy).
+> Please open issues and pull requests there.
+
 [![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/hashy/blob/main/LICENSE)
 [![GitHub release](https://img.shields.io/github/release/xmidt-org/hashy.svg)](https://github.com/xmidt-org/hashy/releases)
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/xmidt-org/hashy)](https://pkg.go.dev/github.com/xmidt-org/hashy)

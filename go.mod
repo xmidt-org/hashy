@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/hashy instead.
 module github.com/xmidt-org/hashy
 
 go 1.27.0
